@@ -16,7 +16,7 @@ long_description: |
 screenshots:
   - screenshots/screenshot.png
 url: "https://github.com/barebaric/rayforge-addon-smart-stock"
-api_version: 18
+api_version: 25
 author:
   name: "Samuel Abels"
   email: "noreply@rayforge.org"
