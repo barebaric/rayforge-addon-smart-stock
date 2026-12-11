@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Rayforge\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-17 23:10+0100\n"
+"POT-Creation-Date: 2026-12-11 02:30+0100\n"
 "PO-Revision-Date: 2026-09-27 22:58\n"
 "Last-Translator: Samuel Abels <knipknap@gmail.com>\n"
 "Language-Team: none\n"
@@ -236,12 +236,30 @@ msgstr "अभी"
 
 #: smart_stock/widgets/reference_capture_group.py
 #, python-brace-format
+msgid "{minutes} minute ago"
+msgid_plural "{minutes} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: smart_stock/widgets/reference_capture_group.py
+#, python-brace-format
+msgid "{hours} hour ago"
+msgid_plural "{hours} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: smart_stock/widgets/reference_capture_group.py
+#, python-brace-format
 msgid "Reference captured {time}"
 msgstr "संदर्भ {time} कैप्चर हुआ"
 
 #: smart_stock/widgets/reference_capture_group.py
 msgid "Cannot capture: machine work area unknown"
 msgstr "कैप्चर नहीं कर सकते: मशीन कार्य क्षेत्र अज्ञात"
+
+#: smart_stock/frontend.py
+msgid "No camera is configured. Add a camera in the camera settings first."
+msgstr "कोई कैमरा कॉन्फ़िगर नहीं है। पहले कैमरा सेटिंग्स में कैमरा जोड़ें।"
 
 #: smart_stock/frontend.py
 msgid "Detect Stock from Camera..."

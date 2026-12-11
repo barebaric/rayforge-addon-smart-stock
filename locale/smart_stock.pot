@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-17 23:10+0100\n"
+"POT-Creation-Date: 2026-12-11 02:30+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,6 +16,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
 #: smart_stock/dialogs/stock_detection_dialog.py
 msgid "Stock Detection"
@@ -236,11 +237,29 @@ msgstr ""
 
 #: smart_stock/widgets/reference_capture_group.py
 #, python-brace-format
+msgid "{minutes} minute ago"
+msgid_plural "{minutes} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: smart_stock/widgets/reference_capture_group.py
+#, python-brace-format
+msgid "{hours} hour ago"
+msgid_plural "{hours} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: smart_stock/widgets/reference_capture_group.py
+#, python-brace-format
 msgid "Reference captured {time}"
 msgstr ""
 
 #: smart_stock/widgets/reference_capture_group.py
 msgid "Cannot capture: machine work area unknown"
+msgstr ""
+
+#: smart_stock/frontend.py
+msgid "No camera is configured. Add a camera in the camera settings first."
 msgstr ""
 
 #: smart_stock/frontend.py

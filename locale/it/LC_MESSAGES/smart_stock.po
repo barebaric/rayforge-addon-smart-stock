@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Rayforge\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 11:36+0100\n"
+"POT-Creation-Date: 2026-12-11 02:30+0100\n"
 "PO-Revision-Date: 2026-12-07 03:00+0100\n"
 "Last-Translator: \n"
 "Language-Team: Italian\n"
@@ -97,8 +97,8 @@ msgstr "Riferimento caricato - Pronto"
 
 #: smart_stock/dialogs/stock_detection_dialog.py
 msgid "No reference - Click 'Capture Reference' to capture one"
-msgstr "Nessun riferimento - fai clic su 'Acquisisci riferimento' per"
-"acquisirne uno"
+msgstr ""
+"Nessun riferimento - fai clic su 'Acquisisci riferimento' per acquisirne uno"
 
 #: smart_stock/dialogs/stock_detection_dialog.py
 msgid "Not found"
@@ -199,8 +199,8 @@ msgstr "Riferimento materiale grezzo intelligente"
 
 #: smart_stock/widgets/reference_capture_group.py
 msgid "Capture reference image for stock detection"
-msgstr "Acquisisci l'immagine di riferimento per il rilevamento del materiale"
-"grezzo"
+msgstr ""
+"Acquisisci l'immagine di riferimento per il rilevamento del materiale grezzo"
 
 #: smart_stock/widgets/reference_capture_group.py
 msgid "Selected Camera"
@@ -236,6 +236,20 @@ msgstr "Adesso"
 
 #: smart_stock/widgets/reference_capture_group.py
 #, python-brace-format
+msgid "{minutes} minute ago"
+msgid_plural "{minutes} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: smart_stock/widgets/reference_capture_group.py
+#, python-brace-format
+msgid "{hours} hour ago"
+msgid_plural "{hours} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: smart_stock/widgets/reference_capture_group.py
+#, python-brace-format
 msgid "Reference captured {time}"
 msgstr "Riferimento acquisito {time}"
 
@@ -245,7 +259,8 @@ msgstr "Impossibile acquisire: area di lavoro della macchina sconosciuta"
 
 #: smart_stock/frontend.py
 msgid "No camera is configured. Add a camera in the camera settings first."
-msgstr "Nessuna telecamera configurata. Aggiungi prima una telecamera nelle"
+msgstr ""
+"Nessuna telecamera configurata. Aggiungi prima una telecamera nelle "
 "impostazioni della telecamera."
 
 #: smart_stock/frontend.py

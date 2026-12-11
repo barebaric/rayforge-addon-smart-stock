@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-17 23:10+0100\n"
+"POT-Creation-Date: 2026-12-11 02:30+0100\n"
 "PO-Revision-Date: 2026-03-09 23:24+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -235,12 +235,30 @@ msgstr "刚才"
 
 #: smart_stock/widgets/reference_capture_group.py
 #, python-brace-format
+msgid "{minutes} minute ago"
+msgid_plural "{minutes} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: smart_stock/widgets/reference_capture_group.py
+#, python-brace-format
+msgid "{hours} hour ago"
+msgid_plural "{hours} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: smart_stock/widgets/reference_capture_group.py
+#, python-brace-format
 msgid "Reference captured {time}"
 msgstr "参考已于 {time} 捕获"
 
 #: smart_stock/widgets/reference_capture_group.py
 msgid "Cannot capture: machine work area unknown"
 msgstr "无法捕获：机器工作区域未知"
+
+#: smart_stock/frontend.py
+msgid "No camera is configured. Add a camera in the camera settings first."
+msgstr "未配置摄像头。请先在摄像头设置中添加摄像头。"
 
 #: smart_stock/frontend.py
 msgid "Detect Stock from Camera..."

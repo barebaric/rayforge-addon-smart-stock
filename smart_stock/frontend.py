@@ -81,9 +81,3 @@ def register_actions(action_registry):
         label=_("Detect Stock from Camera..."),
         menu=MenuPlacement(menu_id="tools", priority=60),
     )
-
-
-@hookimpl
-def on_unload():
-    """Cleanup when addon is unloaded."""
-    pass

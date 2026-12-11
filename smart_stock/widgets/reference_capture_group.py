@@ -1,6 +1,6 @@
 import logging
 import time
-from gettext import gettext as _
+from gettext import gettext as _, ngettext
 from typing import TYPE_CHECKING, Optional
 
 from blinker import Signal
@@ -124,10 +124,18 @@ class ReferenceCaptureGroup(Adw.PreferencesGroup):
                 time_str = _("Just now")
             elif elapsed < 3600:
                 minutes = int(elapsed / 60)
-                time_str = _(f"{minutes} minute(s) ago")
+                time_str = ngettext(
+                    "{minutes} minute ago",
+                    "{minutes} minutes ago",
+                    minutes,
+                ).format(minutes=minutes)
             else:
                 hours = int(elapsed / 3600)
-                time_str = _(f"{hours} hour(s) ago")
+                time_str = ngettext(
+                    "{hours} hour ago",
+                    "{hours} hours ago",
+                    hours,
+                ).format(hours=hours)
             self._status_row.set_subtitle(
                 _("Reference captured {time}").format(time=time_str)
             )
