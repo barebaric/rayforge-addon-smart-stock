@@ -240,15 +240,15 @@ msgstr "Gerade eben"
 #, python-brace-format
 msgid "{minutes} minute ago"
 msgid_plural "{minutes} minutes ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{minutes} Minute"
+msgstr[1] "{minutes} Minuten"
 
 #: smart_stock/widgets/reference_capture_group.py
 #, python-brace-format
 msgid "{hours} hour ago"
 msgid_plural "{hours} hours ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{hours} Stunde"
+msgstr[1] "{hours} Stunden"
 
 #: smart_stock/widgets/reference_capture_group.py
 #, python-brace-format

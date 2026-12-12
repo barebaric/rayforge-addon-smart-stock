@@ -239,17 +239,17 @@ msgstr "Щойно"
 #, python-brace-format
 msgid "{minutes} minute ago"
 msgid_plural "{minutes} minutes ago"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "{minutes} хвилину тому"
+msgstr[1] "{minutes} хвилини тому"
+msgstr[2] "{minutes} хвилин тому"
 
 #: smart_stock/widgets/reference_capture_group.py
 #, python-brace-format
 msgid "{hours} hour ago"
 msgid_plural "{hours} hours ago"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "{hours} годину тому"
+msgstr[1] "{hours} години тому"
+msgstr[2] "{hours} годин тому"
 
 #: smart_stock/widgets/reference_capture_group.py
 #, python-brace-format
