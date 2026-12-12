@@ -1,6 +1,7 @@
 """Reference manager for storing and loading camera reference images."""
 
 import logging
+import shutil
 from pathlib import Path
 from typing import Optional
 
@@ -8,6 +9,7 @@ import cv2
 import yaml
 from blinker import Signal
 
+from rayforge import config
 from rayforge.config import get_addon_data_dir
 
 from ..models.reference_image import ReferenceImage
@@ -15,18 +17,58 @@ from ..models.reference_image import ReferenceImage
 logger = logging.getLogger(__name__)
 
 
+def migrate_legacy_references(storage_dir: Path) -> None:
+    """
+    Move references from the pre-addon-folder location.
+
+    References used to live under the addon's manifest name. The
+    application now names the folder after the addon's installation
+    directory, so move the old references once and keep them available
+    after an upgrade.
+
+    Args:
+        storage_dir: The references folder the addon uses now.
+    """
+    legacy_dir = config.ADDON_DATA_DIR / "smart_stock" / "references"
+    storage_dir = Path(storage_dir)
+    if legacy_dir.resolve() == storage_dir.resolve():
+        return
+    if not legacy_dir.is_dir():
+        return
+
+    storage_dir.parent.mkdir(parents=True, exist_ok=True)
+    if not storage_dir.exists():
+        shutil.move(str(legacy_dir), str(storage_dir))
+        return
+
+    for item in legacy_dir.iterdir():
+        target = storage_dir / item.name
+        if target.exists():
+            continue
+        shutil.move(str(item), str(target))
+    try:
+        legacy_dir.rmdir()
+    except OSError:
+        logger.warning(
+            "Legacy reference folder %s is not empty; leaving it in place",
+            legacy_dir,
+        )
+
+
 class ReferenceManager:
     """
     Manages reference images per camera with persistence to disk.
 
-    References are stored in the user config directory:
+    References are stored in the addon's data folder:
     - Raw frames saved as PNG files for easy viewing/editing
     - Metadata stored in a YAML index file
     """
 
     def __init__(self):
         self._references: dict[str, ReferenceImage] = {}
-        self._storage_dir = get_addon_data_dir("smart_stock") / "references"
+        storage_dir = get_addon_data_dir("smart_stock") / "references"
+        migrate_legacy_references(storage_dir)
+        self._storage_dir = storage_dir
         self._index_file = self._storage_dir / "index.yaml"
 
         self.reference_added = Signal()
